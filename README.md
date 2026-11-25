@@ -9,7 +9,7 @@
 
 Modelagem econométrica, financeira e de *Machine Learning* aplicada à série histórica de preços da saca de café, com projeção sazonal de 5 anos e visualização interativa na web.
 
-🔗 **[Acesse o Dashboard Interativo Online](https://iamdatagabs.github.io/coffee_quant/)**
+🔗 **[Acesse o Dashboard Interativo Online](https://iamdatagabs.github.io/coffee_quant/)** · [Portfólio](https://iamdatagabs.github.io/iamdatagabs/portfolio/)
 
 ---
 
