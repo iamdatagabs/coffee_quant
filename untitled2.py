@@ -124,7 +124,7 @@ pred_teste = modelo_val.forecast(horizonte_teste)
 rmse = np.sqrt(mean_squared_error(teste, pred_teste))
 mae = mean_absolute_error(teste, pred_teste)
 mape = mean_absolute_percentage_error(teste, pred_teste) * 100
-mase = mae / np.mean(np.abs(np.diff(treino, n=12)))
+mase = mae / np.mean(np.abs(treino.iloc[12:].to_numpy() - treino.iloc[:-12].to_numpy()))
 
 metricas_ml = {
     'RMSE (Erro Quadrático)': f"R$ {rmse:.2f}",
