@@ -2,7 +2,52 @@
   "dataset": "CEPEA/ESALQ-USP coffee indicators",
   "provider": "DataX PIRANOT",
   "source": "CEPEA/ESALQ-USP",
-  "fetched_at": null,
-  "series": [],
-  "caveat": "Daily reference indicator, not an intraday exchange quote or a transaction offer."
+  "license": "CEPEA (CC BY-NC 4.0)",
+  "fetched_at": "2026-12-11T22:00:00.000Z",
+  "api_last_updated": "2026-12-11T22:00:00.000Z",
+  "series": [
+    {
+      "id": "cafe-arabica",
+      "title": "Indicador do Café Arábica CEPEA/ESALQ-USP",
+      "frequency": "diaria",
+      "source_url": "https://cepea.org.br/br/indicador/cafe.aspx",
+      "notes": [
+        "Reais por saca de 60 kg líquido; indicador de referência CEPEA/ESALQ-USP."
+      ],
+      "rows": [
+        {
+          "date": "2026-12-10",
+          "brl": 1667.79,
+          "usd": 288.83
+        },
+        {
+          "date": "2026-12-11",
+          "brl": 1656.52,
+          "usd": 288.24
+        }
+      ]
+    },
+    {
+      "id": "cafe-robusta",
+      "title": "Indicador do Café Robusta CEPEA/ESALQ-USP",
+      "frequency": "diaria",
+      "source_url": "https://cepea.org.br/br/indicador/cafe.aspx",
+      "notes": [
+        "Reais por saca de 60 kg; indicador de referência CEPEA/ESALQ-USP."
+      ],
+      "rows": [
+        {
+          "date": "2026-12-10",
+          "brl": 827.41,
+          "usd": 143.29
+        },
+        {
+          "date": "2026-12-11",
+          "brl": 815.59,
+          "usd": 141.92
+        }
+      ]
+    }
+  ],
+  "caveat": "Valores diários de referência, não são cotações intradiárias de bolsa nem ofertas de negociação. Snapshot inicial com última referência disponível em 11/12/2026; atualização automática depende do segredo DATA_X_API_KEY."
 }
