@@ -35,3 +35,22 @@ Diferente de abordagens lineares simples que ignoram a dinâmica agrícola, este
 ├── analise_cafe.ipynb       # Notebook principal (ETL, modelagem e exportação)
 ├── preco_cafe.csv           # Base histórica de preços mensais
 └── README.md                # Documentação do projeto
+
+
+## 📈 Dados atuais do mercado (CEPEA/ESALQ-USP)
+
+O dashboard também publica um snapshot diário dos indicadores **Café Arábica** e **Café Robusta**, consumidos da API DataX PIRANOT, que organiza dados públicos do CEPEA/ESALQ-USP. A atualização automática está programada para dias úteis, após a janela de publicação do indicador. Isso é **atualização diária**, não cotação intradiária em tempo real nem preço garantido de negociação.
+
+- Fonte primária: [CEPEA/ESALQ-USP — Café](https://cepea.org.br/br/indicador/cafe.aspx).
+- Distribuição estruturada: [DataX — preços agropecuários](https://www.piranot.com.br/datax/docs/dataset-agro-cepea).
+- Snapshot publicado: [coffee-live.json](./coffee-live.json).
+- A licença declarada pelo CEPEA é **CC BY-NC 4.0**; uso comercial exige autorização do CEPEA. O painel deve manter a atribuição da fonte.
+
+### Ativar a atualização automática
+
+1. Obtenha uma chave de API do DataX PIRANOT.
+2. No GitHub, abra **Settings → Secrets and variables → Actions → New repository secret**.
+3. Crie o segredo com o nome `DATA_X_API_KEY` e cole a chave. Não coloque a chave no HTML, no JavaScript ou em arquivos versionados.
+4. Em **Actions → Update daily CEPEA coffee data**, execute **Run workflow** para a primeira carga. Depois, o agendamento roda de segunda a sexta às 19h30 (horário de Brasília), sujeito à publicação da fonte.
+
+O histórico original até 2023 permanece identificado como base histórica de pesquisa. Não misture essa série mensal com o indicador diário sem harmonizar unidade, praça, metodologia e periodicidade.
