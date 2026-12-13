@@ -1,0 +1,8 @@
+{
+  "dataset": "CEPEA/ESALQ-USP coffee indicators",
+  "provider": "DataX PIRANOT",
+  "source": "CEPEA/ESALQ-USP",
+  "fetched_at": null,
+  "series": [],
+  "caveat": "Daily reference indicator, not an intraday exchange quote or a transaction offer."
+}
