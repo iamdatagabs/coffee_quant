@@ -3,8 +3,8 @@
   "provider": "DataX PIRANOT",
   "license": "CEPEA (CC BY-NC 4.0), conforme declarado nas páginas dos indicadores: uso não comercial, com atribuição \"CEPEA/ESALQ-USP\"",
   "source": "CEPEA/ESALQ-USP",
-  "fetched_at": "2026-12-18T01:36:38.397175+00:00",
-  "api_last_updated": "2026-12-17T22:00:00.910Z",
+  "fetched_at": "2026-12-19T01:27:43.754691+00:00",
+  "api_last_updated": "2026-12-18T22:00:00.716Z",
   "series": [
     {
       "id": "indicador-do-cafe-arabica-cepea-esalq",
@@ -13,11 +13,6 @@
       "source_url": "https://www.cepea.org.br/br/indicador/cafe.aspx",
       "notes": [],
       "rows": [
-        {
-          "date": "2006-11-28",
-          "brl": 285.54,
-          "usd": 130.5
-        },
         {
           "date": "2006-11-29",
           "brl": 284.78,
@@ -25012,6 +25007,11 @@
           "date": "2026-12-17",
           "brl": 1667.87,
           "usd": 294.04
+        },
+        {
+          "date": "2026-12-18",
+          "brl": 1690.16,
+          "usd": 298.62
         }
       ]
     },
@@ -25022,11 +25022,6 @@
       "source_url": "https://www.cepea.org.br/br/indicador/cafe.aspx",
       "notes": [],
       "rows": [
-        {
-          "date": "2006-09-14",
-          "brl": 184.23,
-          "usd": 85.17
-        },
         {
           "date": "2006-09-15",
           "brl": 183.36,
@@ -50021,6 +50016,11 @@
           "date": "2026-12-17",
           "brl": 812.38,
           "usd": 143.22
+        },
+        {
+          "date": "2026-12-18",
+          "brl": 824.26,
+          "usd": 145.63
         }
       ]
     }
